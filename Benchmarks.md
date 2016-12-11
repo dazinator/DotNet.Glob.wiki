@@ -1,6 +1,6 @@
 The following are the results from the latest benchmarks, that compared DotNetGlob against https://github.com/kthompson/glob/ 
 
-The reason for the benchmarks was to see how DotNet Glob stacks up against an alternative implementation that is Regex based.
+The reason for the benchmarks was to see how DotNet Glob stacks up against an alternative implementation that is currently Regex based.
 
 The following are the results from benchmarking the `Glob.IsMatch()` method, against a number of generated non-matching strings. A number of diffrent globbing patterns are tested.
 
