@@ -6,7 +6,7 @@ The percentages represent the proportion of time it takes for DotNet.Glob to ret
 
 Benchmark Non Matching Strings	
 		
-| Patter / Runtime / Number Of Matches | DotNetGlob IsMatch (Scale) |
+| Pattern / Runtime / Number Of Matches | DotNetGlob IsMatch (Scale) |
 |------------------|---------------------------------------------------|
 |p?th/a[bcd]b[e-g].txt|15.17%| 
 | Clr	|15.50% | 	
