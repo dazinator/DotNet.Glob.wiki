@@ -6,9 +6,9 @@ The following set of benchmarks compare `DotNetGlob` in relation to a Compiled `
 
 ## Parsing a Pattern String
 
-The following compares creation of a new compiled regex, to the creation of a new `DotNetGlob` given a string representing the a glob pattern. 
+The following compares creation of a new compiled regex for glob pattern matching, to the creation of a new `DotNetGlob`, for glob pattern matching. 
 
-This tests how efficiently Regex can parse the string into a compiled Regex, versus how efficiently `DotNetGlob` can parse the string, and tokenise it appropriately.
+This tests how efficiently Regex can parse a regex pattern string into a compiled Regex, versus how efficiently `DotNetGlob` can parse an equivalent glob pattern string, and tokenise it appropriately.
 
 ``` ini
 
