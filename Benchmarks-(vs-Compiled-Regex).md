@@ -1,8 +1,8 @@
 The following set of benchmarks compare `DotNetGlob` in relation to a Compiled `Regex` with respect to:
 
-- Parsing / Compiling an initial glob pattern string.
 - Performing various kinds of successful matches.
 - Performing various kinds of unsuccessful matches.
+- Parsing / Compiling an initial glob pattern string.
 
 ## Successful Matching
 
