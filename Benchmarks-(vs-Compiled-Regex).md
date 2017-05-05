@@ -4,6 +4,8 @@ The following set of benchmarks compare `DotNetGlob` in relation to a Compiled `
 - Performing various kinds of unsuccessful matches.
 - Parsing / Compiling an initial glob pattern string.
 
+Thank you to @genbox for running these benchmarks on his machine, and uploading the results!
+
 ## Successful Matching
 
 The following compares `DotNetGlob` to `Regex` in how efficiently they can perform successful matches of globbing patterns. Comparisons are made for multiple types of glob pattern (some more simple, others more complex) as well as different levels of stress.
