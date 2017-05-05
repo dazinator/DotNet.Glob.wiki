@@ -1,3 +1,15 @@
+The following set of benchmarks compare `DotNetGlob` in relation to a Compiled `Regex` with respect to:
+
+- Parsing / Compiling an initial glob pattern string.
+- Performing various kinds of successful matches.
+- Performing various kinds of unsuccessful matches.
+
+## Parsing a Pattern String
+
+The following compares creation of a new compiled regex, to the creation of a new `DotNetGlob` given a string representing the a glob pattern. 
+
+This tests how efficiently Regex can parse the string into a compiled Regex, versus how efficiently `DotNetGlob` can parse the string, and tokenise it appropriately.
+
 ``` ini
 
 BenchmarkDotNet=v0.10.5, OS=Windows 10.0.15063
@@ -24,3 +36,5 @@ dotnet cli version=1.0.3
  |         New_DotNet_Glob |  Clr |     Clr |                                p?th/a[e-g].txt |  1.824 us | 0.0076 us | 0.0072 us |  1.810 us |  1.830 us |   0.04 | 0.3819 |   1.67 kB |
  | New_Compiled_Regex_Glob | Core |    Core |                                p?th/a[e-g].txt |  7.164 us | 0.0358 us | 0.0335 us |  7.113 us |  7.227 us |   1.00 | 1.8809 |   8.06 kB |
  |         New_DotNet_Glob | Core |    Core |                                p?th/a[e-g].txt |  1.568 us | 0.0087 us | 0.0081 us |  1.551 us |  1.577 us |   0.22 | 0.3805 |   1.66 kB |
+
+
