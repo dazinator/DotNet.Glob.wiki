@@ -6,7 +6,9 @@ The following set of benchmarks compare `DotNetGlob` in relation to a Compiled `
 
 ## Successful Matching
 
-The following compares `DotNetGlob` to `Regex` in how efficiently they can perform successful matches of globbing patterns. Comparisons are made for multiple types of glob pattern (some more simple, others more complicated) and the tests check against different volumes of strings to see how each performs under different volumes of stress.
+The following compares `DotNetGlob` to `Regex` in how efficiently they can perform successful matches of globbing patterns. Comparisons are made for multiple types of glob pattern (some more simple, others more complex) as well as different levels of stress.
+
+Before each test is performed, a volume of test strings is generated that match the particular glob pattern, but with random variations. The Compiled Regex or DotNetGlob, is then tested at how efficiently it can match all of those generated strings given the glob pattern.
 
 ``` ini
 
